@@ -318,6 +318,11 @@ h3 a:hover {
   margin-bottom: 2.2em;
 }
 
+.academic-entry-compact {
+  min-height: 0;
+  margin-bottom: 2.8em;
+}
+
 .academic-text {
   max-width: 27em;
 }
@@ -353,7 +358,7 @@ h3 a:hover {
 }
 
 .academic-media-large {
-  width: 26em;
+  width: 24em;
 }
 
 .academic-media-small {

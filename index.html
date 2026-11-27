@@ -258,7 +258,7 @@
       </section>
 
       <div id="filters" class="button-group">
-        <button class="button is-checked" id="academicButton" data-filter=".academic"><span>Academic Activities</span></button>
+        <button class="button is-checked" id="academicButton" data-filter=".academic"><span>Outreach</span></button>
         <button class="button" id="researchButton" data-filter=".publication"><span>Selected Publication</span></button>
         <button class="button" id="experienceButton" data-filter=".experience"><span>Experience</span></button>
         <button class="button" data-filter=".project"><span>Projects</span></button>
@@ -333,8 +333,38 @@
           
         </div>
 
-        <!-- Academic Activities -->
+        <!-- Outreach -->
         <div class="list-item academic" data-category="academic">
+          <div class="academic-entry academic-entry-compact">
+            <div class="academic-text">
+              <div class="academic-title">Featured Interview @ Yafang Xie</div>
+              <div class="academic-meta">Our research on Embodied Intelligence was interviewed by Yafang Xie (Former Anchor at Phoenix TV [凤凰卫视]).</div>
+            </div>
+            <a class="academic-media academic-media-small" target="_blank" rel="noopener noreferrer" href="https://ik.imagekit.io/xxyvnpkee/yafangxie_interview.png">
+              <img src="https://ik.imagekit.io/xxyvnpkee/yafangxie_interview.png" alt="Yafang Xie visiting our embodied intelligence research demonstration">
+            </a>
+          </div>
+
+          <div class="academic-entry academic-entry-compact">
+            <div class="academic-text">
+              <div class="academic-title">Media Coverage @ <a target="_blank" href="https://mp.weixin.qq.com/s/3bjxHXwfbZ9TkaSdSk8I2w">Official WeChat Account of HKU </a> </div>
+              <div class="academic-meta">Compass 1:Towards Open-World and Persistent Embodied Navigation from Monocular RGB Videos</div>
+            </div>
+            <a class="academic-media academic-media-small" target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/3bjxHXwfbZ9TkaSdSk8I2w">
+              <img src="https://ik.imagekit.io/xxyvnpkee/hku-logo.svg" alt="The University of Hong Kong coat of arms and wordmark">
+            </a>
+          </div>
+
+          <div class="academic-entry academic-entry-compact">
+            <div class="academic-text">
+              <div class="academic-title">Feature Highlight @ <a target="_blank" rel="noopener noreferrer" href="https://adacompnus.github.io/open-world-navigation-26/">RSS 2026 Workshop</a><br>Open-World Navigation</div>
+              <div class="academic-meta">Sparse Video Generation Propels Real-World Beyond-the-View Vision-Language Navigation</div>
+            </div>
+            <a class="academic-media academic-media-small" target="_blank" rel="noopener noreferrer" href="https://adacompnus.github.io/open-world-navigation-26/">
+              <img src="https://ik.imagekit.io/xxyvnpkee/rss2026-open-world-navigation-feature.png" alt="Open-World Navigation feature highlight at the RSS 2026 Workshop">
+            </a>
+          </div>
+
           <div class="academic-entry">
             <div class="academic-text">
               <div class="academic-title">Program Chair @ <a target="_blank" href="https://opendrivelab.com/rss2026/workshop#schedule">RSS 2026 Workshop</a> <br> Towards Robust Execution of Long-Horizon Whole-Body Control Tasks</div>
@@ -348,7 +378,7 @@
           <div class="academic-entry">
             <div class="academic-text">
               <div class="academic-title">Invited Speaker @ <a target="_blank" href="https://lumina-embodied.ai/">Lumina Community</a></div>
-              <div class="academic-meta">Topic: Sparse Video Generation Propels Real-World Beyond-the-View Vision-Language Navigation</div>
+              <div class="academic-meta">Sparse Video Generation Propels Real-World Beyond-the-View Vision-Language Navigation</div>
             </div>
             <a class="academic-media academic-media-small" target="_blank" href="https://lumina-embodied.ai/">
               <img src="https://ik.imagekit.io/xxyvnpkee/lumina_talk.png" alt="SparseVideoNav Lumina Talk Poster">
@@ -859,7 +889,7 @@
           const $grid = $('.grid').isotope({
             itemSelector: '.list-item',
             layoutMode: 'fitRows',
-            filter: '.academic', // 默认显示Academic Activities
+            filter: '.academic', // 默认显示Outreach
             initLayout: true,
             hiddenStyle: { opacity: 0, display: 'none' },  // 明确设置隐藏样式
             visibleStyle: { opacity: 1, display: 'block' }  // 明确设置显示样式
@@ -887,7 +917,7 @@
           if (window.jQuery && window.Isotope) {
             const $grid = initIsotope();
             
-            // 初始显示Academic Activities
+            // 初始显示Outreach
             $grid.isotope({ filter: '.academic' });
             $('#academicButton').addClass('is-checked');
 
