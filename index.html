@@ -186,7 +186,7 @@
           <h1>  <b> Hai </b>  <b> Zhang </b> | <span class="chinese-text"> 张 海 </span></h1>
           <p>
             Hi there!  
-            I'm a second-year PhD student at <a target="_blank" href="https://mmlab.hk/">The Multimedia Laboratory (MMLab)</a> of <a target="_blank" href="https://www.hku.hk/">The University of Hong Kong</a>, jointly supervised by <a target="_blank" href="https://lihongyang.info/">Prof. Hongyang Li</a> and <a target="_blank" href="https://repository.hku.hk/cris/rp/rp02460">Prof. Fu Zhang</a>.
+            I'm a second-year PhD candidate at <a target="_blank" href="https://mmlab.hk/">The Multimedia Laboratory (MMLab)</a> of <a target="_blank" href="https://www.hku.hk/">The University of Hong Kong</a>, jointly supervised by <a target="_blank" href="https://lihongyang.info/">Prof. Hongyang Li</a> and <a target="_blank" href="https://repository.hku.hk/cris/rp/rp02460">Prof. Fu Zhang</a>.
             I also serve as the head TA for the newly launched undergraduate course <a target="_blank" href="https://mmlab.hk/CCAI9025">CCAI9025</a> and get <a target="_blank" href="https://commoncore.hku.hk/2026/07/27/tutor-innovation-awards/">HKU CCTIA Award</a> as the only student recipient.
             <br>
             Prior to this, I received my Master's and Bachelor's degrees in Computer Science from <a target="_blank" href="https://cs.tongji.edu.cn/index.htm">Tongji University</a>, where I was honored to be advised by <a target="_blank" href="http://cs1.tongji.edu.cn/~junqiao/">Prof. Junqiao Zhao</a>.
@@ -258,7 +258,7 @@
       </section>
 
       <div id="filters" class="button-group">
-        <button class="button is-checked" id="academicButton" data-filter=".academic"><span>Outreach</span></button>
+        <button class="button is-checked" id="academicButton" data-filter=".academic"><span>Impact</span></button>
         <button class="button" id="researchButton" data-filter=".publication"><span>Selected Publication</span></button>
         <button class="button" id="experienceButton" data-filter=".experience"><span>Experience</span></button>
         <button class="button" data-filter=".project"><span>Projects</span></button>
@@ -333,7 +333,7 @@
           
         </div>
 
-        <!-- Outreach -->
+        <!-- Impact -->
         <div class="list-item academic" data-category="academic">
           <div class="academic-entry academic-entry-compact">
             <div class="academic-text">
@@ -372,6 +372,16 @@
             </div>
             <a class="academic-media academic-media-large" target="_blank" href="https://opendrivelab.com/rss2026/workshop#schedule">
               <img src="https://ik.imagekit.io/xxyvnpkee/rss2026_exwbc_workshop_poster.png?updatedAt=1786513296964" alt="RSS 2026 ExWBC Workshop Poster">
+            </a>
+          </div>
+
+          <div class="academic-entry academic-entry-compact">
+            <div class="academic-text">
+              <div class="academic-title">Head TA @ <a target="_blank" rel="noopener noreferrer" href="https://commoncore.hku.hk/2026/07/27/tutor-innovation-awards/">HKU CCTIA AWARD</a></div>
+              <div class="academic-meta">CCAI9025: AI-Driven Robotics for Humankind</div>
+            </div>
+            <a class="academic-media academic-media-small" target="_blank" rel="noopener noreferrer" href="https://commoncore.hku.hk/2026/07/27/tutor-innovation-awards/">
+              <img src="https://ik.imagekit.io/xxyvnpkee/cctia.png" alt="HKU Common Core Tutor Innovation Award">
             </a>
           </div>
 
@@ -835,7 +845,7 @@
 
         <!-- CV -->
         <div class="list-item cv" data-category="cv">
-          <iframe class="pdfContainer" data-src="https://ik.imagekit.io/xxyvnpkee/Resume.pdf?updatedAt=1794538831351" width="900" height="1170" style="border:none;"></iframe>
+          <iframe class="pdfContainer" data-src="https://ik.imagekit.io/xxyvnpkee/Resume.pdf?updatedAt=1795797425338" width="900" height="1170" style="border:none;"></iframe>
           <div class="errorMessage">Unable to display the PDF. Please try again later.</div>
         </div>
 
@@ -889,7 +899,7 @@
           const $grid = $('.grid').isotope({
             itemSelector: '.list-item',
             layoutMode: 'fitRows',
-            filter: '.academic', // 默认显示Outreach
+            filter: '.academic', // 默认显示 Impact
             initLayout: true,
             hiddenStyle: { opacity: 0, display: 'none' },  // 明确设置隐藏样式
             visibleStyle: { opacity: 1, display: 'block' }  // 明确设置显示样式
@@ -917,7 +927,7 @@
           if (window.jQuery && window.Isotope) {
             const $grid = initIsotope();
             
-            // 初始显示Outreach
+          // 初始显示 Impact
             $grid.isotope({ filter: '.academic' });
             $('#academicButton').addClass('is-checked');
 
